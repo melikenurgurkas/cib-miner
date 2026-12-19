@@ -1,4 +1,4 @@
-"""Ölçek benchmark'ı (PRD KPI: >=50.000 düğümlü alt graf için öznitelik çıkarımı + kümeleme < 3 dk).
+"""Ölçek benchmark'ı (Hedef: >=50.000 düğümlü alt graf için öznitelik çıkarımı + kümeleme < 3 dk).
 Cresci kullanıcıları, zaman ekseninde 10 yıl kaydırılarak kopyalanır (kopyalar arası eşzamanlılık oluşmaz).
 Yalnızca HIZ ölçer; doğruluk iddiası taşımaz. Bellek için tweetlerin 30 sn'lik zaman kovalarının 1/16'i tutulur (eşzamanlı eylemler bozulmaz)."""
 import sys, time, json
