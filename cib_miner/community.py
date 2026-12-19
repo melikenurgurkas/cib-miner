@@ -92,7 +92,7 @@ def community_table(labels, pairs, users_label=None, ia_gap=None):
     t = size.to_frame().join(t).fillna({"n_edges": 0, "mean_w": 0, "coactions": 0})
     t["density"] = t.n_edges / np.maximum(t["size"] * (t["size"] - 1) / 2, 1)
     t["mean_dt"] = t.mean_dt.fillna(C.SYNC_WINDOW); t["var_dt"] = t.var_dt.fillna(C.SYNC_WINDOW ** 2 / 12)
-    # PRD Aşama 4: yüksek yoğunluk + yüksek ortalama kenar ağırlığı + düşük zaman farkı varyansı
+    # Aşama 4: yüksek yoğunluk + yüksek ortalama kenar ağırlığı + düşük zaman farkı varyansı
     std_dt = np.sqrt(t.var_dt)
     tight = 1.0 / (1.0 + std_dt / 10.0)                    # 10 sn: pencere (30 sn) üçte biri
     t["coord_score"] = t.density * t.mean_w * tight
