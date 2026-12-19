@@ -1,0 +1,28 @@
+{
+ "n_nodes": 51750,
+ "n_tweets": 7061725,
+ "n_edges": 26025,
+ "n_communities": 42739,
+ "stage_seconds": {
+  "graf_insa": 18.5,
+  "louvain": 1.4,
+  "topolojik": 0.7,
+  "zamansal": 11.3,
+  "icerik": 13.2
+ },
+ "total_seconds": 45.1,
+ "kpi_under_180s": true,
+ "notes": "betweenness cutoff=8 (yakla\u015f\u0131k); i\u00e7erik \u00f6rneklem=10 tweet/kullan\u0131c\u0131, 5000 TF-IDF terimi; 2 CPU \u00e7ekirde\u011fi",
+ "stres_testi_tam_yogunluk": {
+  "n_nodes": 51850,
+  "n_edges": 462175,
+  "stage_seconds": {
+   "graf_nesnesi": 0.2,
+   "louvain": 0.7,
+   "topolojik": 6.8
+  },
+  "total_seconds": 7.7
+ },
+ "upper_bound_total_seconds": 50.7,
+ "upper_bound_under_180s": true
+}

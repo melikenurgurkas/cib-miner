@@ -1,0 +1,81 @@
+{
+ "dataset": "TwiBot-20 (resmi train+dev -> test)",
+ "n_users": 11826,
+ "n_bots": 6589,
+ "n_edges": 903397,
+ "n_train": 10643,
+ "n_test": 1183,
+ "louvain_communities": 908,
+ "louvain_modularity": 0.6250808462359583,
+ "isolated_nodes": 878,
+ "njw_silhouette_weighted": 0.17084118261466313,
+ "ablation": {
+  "Yalnızca profil (baz çizgi)": {
+   "n_features": 12,
+   "test": {
+    "f1": 0.8437715072264281,
+    "precision": 0.7539975399753998,
+    "recall": 0.9578125,
+    "accuracy": 0.8081149619611158,
+    "roc_auc": 0.8650494935543278,
+    "pr_auc": 0.8441615853179002
+   }
+  },
+  "İçerik": {
+   "n_features": 9,
+   "test": {
+    "f1": 0.7237949502677888,
+    "precision": 0.7091454272863568,
+    "recall": 0.7390625,
+    "accuracy": 0.694843617920541,
+    "roc_auc": 0.7732389502762431,
+    "pr_auc": 0.7966578910733955
+   }
+  },
+  "Topolojik (graf)": {
+   "n_features": 13,
+   "test": {
+    "f1": 0.6811377245508982,
+    "precision": 0.6537356321839081,
+    "recall": 0.7109375,
+    "accuracy": 0.6398985629754861,
+    "roc_auc": 0.7046903775322283,
+    "pr_auc": 0.7523936876885329
+   }
+  },
+  "İçerik + topolojik": {
+   "n_features": 22,
+   "test": {
+    "f1": 0.7608861726508785,
+    "precision": 0.7443946188340808,
+    "recall": 0.778125,
+    "accuracy": 0.73541842772612,
+    "roc_auc": 0.808154926335175,
+    "pr_auc": 0.830469129007855
+   }
+  },
+  "Profil + içerik": {
+   "n_features": 21,
+   "test": {
+    "f1": 0.8548268238761975,
+    "precision": 0.8089260808926081,
+    "recall": 0.90625,
+    "accuracy": 0.8334742180896028,
+    "roc_auc": 0.9155127762430939,
+    "pr_auc": 0.9124907931343305
+   }
+  },
+  "Tümü (profil+içerik+graf)": {
+   "n_features": 34,
+   "test": {
+    "f1": 0.8755555555555555,
+    "precision": 0.8323943661971831,
+    "recall": 0.9234375,
+    "accuracy": 0.8579881656804734,
+    "roc_auc": 0.9229886049723758,
+    "pr_auc": 0.920757872985521
+   }
+  }
+ },
+ "note": "zaman damgası yok: W=Jaccard (beta=0); komşu listeleri seyrek (~10/hesap)"
+}

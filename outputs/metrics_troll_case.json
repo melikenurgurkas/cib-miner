@@ -1,0 +1,104 @@
+{
+ "n_accounts": 454,
+ "n_tweets": 203461,
+ "n_edges": 1555,
+ "isolated": 214,
+ "communities": 235,
+ "communities_ge5": 5,
+ "modularity": 0.44895742605287986,
+ "njw_silhouette_weighted": 0.5158425862685427,
+ "top_cells": [
+  {
+   "community": 9,
+   "size": 5,
+   "n_edges": 10.0,
+   "mean_w": 0.3391,
+   "mean_dt": 16.075,
+   "var_dt": 0.225,
+   "coactions": 1632.0,
+   "density": 1.0,
+   "coord_score": 0.3237
+  },
+  {
+   "community": 3,
+   "size": 10,
+   "n_edges": 21.0,
+   "mean_w": 0.4007,
+   "mean_dt": 8.5847,
+   "var_dt": 40.5704,
+   "coactions": 396.0,
+   "density": 0.4667,
+   "coord_score": 0.1142
+  },
+  {
+   "community": 1,
+   "size": 48,
+   "n_edges": 442.0,
+   "mean_w": 0.3227,
+   "mean_dt": 14.8504,
+   "var_dt": 17.9175,
+   "coactions": 23759.0,
+   "density": 0.3918,
+   "coord_score": 0.0888
+  },
+  {
+   "community": 0,
+   "size": 83,
+   "n_edges": 761.0,
+   "mean_w": 0.3377,
+   "mean_dt": 13.2326,
+   "var_dt": 31.8774,
+   "coactions": 10799.0,
+   "density": 0.2236,
+   "coord_score": 0.0483
+  },
+  {
+   "community": 2,
+   "size": 56,
+   "n_edges": 80.0,
+   "mean_w": 0.3723,
+   "mean_dt": 10.932,
+   "var_dt": 62.4887,
+   "coactions": 406.0,
+   "density": 0.0519,
+   "coord_score": 0.0108
+  }
+ ],
+ "top_cell_hashtags": {
+  "9": {
+   "merkelmussbleiben": 791,
+   "merkel": 245,
+   "g20": 39,
+   "hamburg": 32,
+   "cdu": 29
+  },
+  "3": {
+   "debatenight": 184,
+   "rncincle": 159,
+   "debate": 156,
+   "demsinphilly": 137,
+   "teapartynews": 135
+  },
+  "1": {
+   "rejecteddebatetopics": 637,
+   "betteralternativetodebates": 535,
+   "thingsyoucantignore": 526,
+   "survivalguidetothanksgiving": 518,
+   "ihavearighttoknow": 495
+  },
+  "0": {
+   "maga": 2092,
+   "tcot": 1941,
+   "trump": 1448,
+   "news": 966,
+   "pjnet": 950
+  },
+  "2": {
+   "nowplaying": 376,
+   "blacklivesmatter": 318,
+   "p2": 195,
+   "listen2": 97,
+   "trump": 95
+  }
+ }
+}

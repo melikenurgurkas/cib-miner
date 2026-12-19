@@ -1,0 +1,270 @@
+{
+ "dataset": "Cresci-2017 (genuine_accounts vs social_spambots_1)",
+ "n_users": 2074,
+ "n_bots": 991,
+ "n_genuine": 1083,
+ "n_tweets": 4449395,
+ "n_edges": 18487,
+ "louvain_communities": 690,
+ "louvain_modularity": 0.548808530793806,
+ "infomap_communities": 713,
+ "infomap_modularity": 0.5100728375320744,
+ "timings_sec": {
+  "yukleme": 1.05,
+  "graf_insa": 15.69,
+  "louvain": 15.91,
+  "infomap": 16.3,
+  "topolojik": 16.67,
+  "zamansal": 19.15,
+  "icerik": 22.32,
+  "modelleme": 46.64
+ },
+ "silhouette": {
+  "njw_weighted_avg_components_ge10": 0.3133373846906724,
+  "per_component": [
+   {
+    "component": 0,
+    "n_nodes": 449,
+    "n_edges": 983,
+    "k": 18,
+    "silhouette": 0.12496269441479144
+   },
+   {
+    "component": 304,
+    "n_nodes": 930,
+    "n_edges": 17472,
+    "k": 8,
+    "silhouette": 0.4042838749421462
+   }
+  ],
+  "feature_space_core_louvain": -0.03718805725678667,
+  "feature_space_bot_vs_genuine": 0.2677214817982518
+ },
+ "bot_network": {
+  "largest_component_nodes": 930,
+  "largest_component_bot_fraction": 1.0,
+  "bots_in_largest_component_pct": 93.84460141271443,
+  "n_components_ge10": 2
+ },
+ "community": {
+  "n_ge5": 23,
+  "n_bot_cells_ge5": 8,
+  "coord_score_auc_vs_bot_fraction": 0.7,
+  "purity_mean_weighted": 0.9985535197685632,
+  "isolated_nodes": 635,
+  "isolated_bot_rate": 0.08818897637795275,
+  "ARI_louvain_vs_label": 0.08198176852322486,
+  "NMI_louvain_vs_label": 0.2601965430024691
+ },
+ "ablation": {
+  "Yalnızca profil (baz çizgi)": {
+   "n_features": 12,
+   "holdout": {
+    "f1": 0.9735234215885947,
+    "precision": 0.9835390946502057,
+    "recall": 0.9637096774193549,
+    "accuracy": 0.9749518304431599,
+    "roc_auc": 0.9917122961552197,
+    "pr_auc": 0.9935088246829649
+   },
+   "cv5": {
+    "f1": 0.976482617586912,
+    "precision": 0.9896373056994818,
+    "recall": 0.963673057517659,
+    "accuracy": 0.9778206364513018,
+    "roc_auc": 0.9900079477998198,
+    "pr_auc": 0.9927528313582746
+   }
+  },
+  "Topolojik": {
+   "n_features": 13,
+   "holdout": {
+    "f1": 0.964509394572025,
+    "precision": 1.0,
+    "recall": 0.9314516129032258,
+    "accuracy": 0.9672447013487476,
+    "roc_auc": 0.9822937745506487,
+    "pr_auc": 0.9752660458929165
+   },
+   "cv5": {
+    "f1": 0.9682457053617908,
+    "precision": 1.0,
+    "recall": 0.9384460141271443,
+    "accuracy": 0.9705882352941176,
+    "roc_auc": 0.9808768296012217,
+    "pr_auc": 0.9833433490117869
+   }
+  },
+  "Zamansal": {
+   "n_features": 13,
+   "holdout": {
+    "f1": 0.9795081967213115,
+    "precision": 0.9958333333333333,
+    "recall": 0.9637096774193549,
+    "accuracy": 0.9807321772639692,
+    "roc_auc": 0.986787287227711,
+    "pr_auc": 0.9913507333694873
+   },
+   "cv5": {
+    "f1": 0.9759097898513582,
+    "precision": 0.9916666666666667,
+    "recall": 0.9606458123107972,
+    "accuracy": 0.9773384763741563,
+    "roc_auc": 0.9880121462506977,
+    "pr_auc": 0.9918720596754323
+   }
+  },
+  "İçerik": {
+   "n_features": 5,
+   "holdout": {
+    "f1": 0.9738430583501007,
+    "precision": 0.9718875502008032,
+    "recall": 0.9758064516129032,
+    "accuracy": 0.9749518304431599,
+    "roc_auc": 0.9915783835257708,
+    "pr_auc": 0.9940445726250486
+   },
+   "cv5": {
+    "f1": 0.9765784114052953,
+    "precision": 0.9856115107913669,
+    "recall": 0.9677093844601413,
+    "accuracy": 0.9778206364513018,
+    "roc_auc": 0.9922338907974168,
+    "pr_auc": 0.9944017051235737
+   }
+  },
+  "CIB (tümü)": {
+   "n_features": 31,
+   "holdout": {
+    "f1": 0.9777777777777777,
+    "precision": 0.979757085020243,
+    "recall": 0.9758064516129032,
+    "accuracy": 0.9788053949903661,
+    "roc_auc": 0.9941227234852994,
+    "pr_auc": 0.9952169023549347
+   },
+   "cv5": {
+    "f1": 0.9821701477330617,
+    "precision": 0.9917695473251029,
+    "recall": 0.9727547931382442,
+    "accuracy": 0.9831243972999035,
+    "roc_auc": 0.9936324426766103,
+    "pr_auc": 0.9951825502808784
+   }
+  },
+  "CIB + profil": {
+   "n_features": 43,
+   "holdout": {
+    "f1": 0.9816700610997964,
+    "precision": 0.9917695473251029,
+    "recall": 0.9717741935483871,
+    "accuracy": 0.9826589595375722,
+    "roc_auc": 0.9951047494345912,
+    "pr_auc": 0.9957436755771163
+   },
+   "cv5": {
+    "f1": 0.982635342185904,
+    "precision": 0.9948293691830403,
+    "recall": 0.970736629667003,
+    "accuracy": 0.9836065573770492,
+    "roc_auc": 0.9934600695269429,
+    "pr_auc": 0.9951631808542015
+   }
+  }
+ },
+ "feature_reduction": {
+  "full_n": 31,
+  "selected_n": 12,
+  "reduction_pct": 61.29032258064516,
+  "selected": [
+   "mention_rate",
+   "comm_size_log",
+   "tfidf_overlap",
+   "ia_entropy",
+   "sync_ratio",
+   "hour_entropy",
+   "hashtag_rate",
+   "frac_gap_le_5s",
+   "dup_text_ratio",
+   "weekday_entropy",
+   "ia_cv",
+   "tweets_per_active_day"
+  ],
+  "holdout": {
+   "f1": 0.975609756097561,
+   "precision": 0.9836065573770492,
+   "recall": 0.967741935483871,
+   "accuracy": 0.976878612716763,
+   "roc_auc": 0.9952981787882395,
+   "pr_auc": 0.9962041271861842
+  },
+  "cv5": {
+   "f1": 0.9831718510963794,
+   "precision": 0.9938144329896907,
+   "recall": 0.9727547931382442,
+   "accuracy": 0.9840887174541948,
+   "roc_auc": 0.994617298996602,
+   "pr_auc": 0.9957764450159445
+  },
+  "holdout_prevalence10": {
+   "f1": 0.9211769398487405,
+   "precision": 0.8788586625265944,
+   "recall": 0.9681666666666667,
+   "accuracy": 0.9835382059800665,
+   "roc_auc": 0.9954237392373924,
+   "pr_auc": 0.9863620811593228
+  }
+ },
+ "full_model_holdout_prevalence10": {
+  "f1": 0.9102708419492694,
+  "precision": 0.8539219665138782,
+  "recall": 0.9748333333333334,
+  "accuracy": 0.9808803986710963,
+  "roc_auc": 0.9941974169741699,
+  "pr_auc": 0.9842718768290908
+ },
+ "isolation_forest_prev10": {
+  "f1": {
+   "mean": 0.1526970954356846,
+   "std": 0.021606980705817583
+  },
+  "precision": {
+   "mean": 0.15206611570247935,
+   "std": 0.021517695661578674
+  },
+  "recall": {
+   "mean": 0.1533333333333333,
+   "std": 0.02169700979209183
+  },
+  "roc_auc": {
+   "mean": 0.7434072022160665,
+   "std": 0.030623099290223006
+  },
+  "pr_auc": {
+   "mean": 0.16705952151623943,
+   "std": 0.01564212705811155
+  }
+ },
+ "isolation_forest_prev10_allfeat": {
+  "f1": {
+   "mean": 0.35435684647302895,
+   "std": 0.04110761564225211
+  },
+  "precision": {
+   "mean": 0.35289256198347096,
+   "std": 0.040937749461912226
+  },
+  "recall": {
+   "mean": 0.35583333333333333,
+   "std": 0.041278897374094826
+  },
+  "roc_auc": {
+   "mean": 0.8377058325638658,
+   "std": 0.011377263954956975
+  },
+  "pr_auc": {
+   "mean": 0.3223480411685107,
+   "std": 0.025769532934362665
+  }
+ }
+}
