@@ -1,4 +1,4 @@
-"""Merkezi yapılandırma (PRD Aşama 2-4 parametreleri)."""
+"""Merkezi yapılandırma (Aşama 2-4 parametreleri)."""
 from pathlib import Path
 import os
 
@@ -12,7 +12,7 @@ for d in (WORK_DIR, OUT_DIR):
 # Kenar ağırlığı: W_ij = ALPHA * Jaccard(H_i,H_j) + BETA * exp(-LAMBDA * dt_ij)
 ALPHA = 0.5
 BETA = 0.5
-LAMBDA = 1.0 / 30.0        # saniye^-1 ; 30 sn'lik senkronizasyon penceresi (PRD)
+LAMBDA = 1.0 / 30.0        # saniye^-1 ; 30 sn'lik senkronizasyon penceresi
 SYNC_WINDOW = 30           # saniye
 PAIR_NEIGHBORS = 15        # her olay için zaman sıralı en fazla k sonraki olay
 MIN_COACTIONS = 2          # kenar için asgari ortak/eşzamanlı eylem
